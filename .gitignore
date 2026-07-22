@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+rh
+*.dSYM/
+*~
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Test binaries
+tests/rush_hour_tests
